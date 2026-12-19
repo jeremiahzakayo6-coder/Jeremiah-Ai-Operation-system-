@@ -1,0 +1,2 @@
+# JAOS currently uses only the Python standard library (Python 3.10+).
+# Add third-party dependencies here as the project grows.
