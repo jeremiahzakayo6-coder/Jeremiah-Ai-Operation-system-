@@ -134,7 +134,7 @@ Never commit API keys, passwords, or customer data to this repository. Use envir
 
 ## License
 
-This project is intended to be released under the **MIT License**. Add a `LICENSE` file to the repository to confirm.
+This project is licensed under the [MIT License](LICENSE).
 
 ## Author
 
