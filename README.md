@@ -92,13 +92,18 @@ Small and medium-sized businesses spend a significant share of their time on rep
 
 ## Getting Started
 
-Installation and usage instructions will be published with the first runnable release.
+**Requirements:** Python 3.10 or newer. No external dependencies are needed yet.
 
 ```bash
 # Clone the repository
 git clone https://github.com/jeremiahzakayo6-coder/Jeremiah-Ai-Operation-system-.git
 cd Jeremiah-Ai-Operation-system-
+
+# Run the demo
+python main.py
 ```
+
+The demo routes three sample requests through the orchestrator: an expense summary (Finance Agent), a customer reply draft (Customer Agent), and an unsupported request that no agent can handle.
 
 ## Roadmap
 
