@@ -49,9 +49,9 @@ Small and medium-sized businesses spend a significant share of their time on rep
 
 | Module | Description | Status |
 |---|---|---|
-| **Orchestrator** | Receives requests, plans tasks, and delegates them to the appropriate agent | 🔲 Planned |
-| **Finance Agent** | Expense tracking, invoicing support, financial summaries and reporting | 🔲 Planned |
-| **Customer Agent** | Customer inquiries, follow-ups, and relationship records | 🔲 Planned |
+| **Orchestrator** | Receives requests, plans tasks, and delegates them to the appropriate agent | ✅ MVP |
+| **Finance Agent** | Expense tracking, invoicing support, financial summaries and reporting | ✅ MVP |
+| **Customer Agent** | Customer inquiries, follow-ups, and relationship records | ✅ MVP |
 | **Workflow Agent** | Multi-step business workflows and scheduled automations | 🔲 Planned |
 | **Memory & Knowledge Layer** | Shared business context accessible to all agents | 🔲 Planned |
 | **Integrations Layer** | Connectors for email, spreadsheets, messaging, payments, and data APIs | 🔲 Planned |
