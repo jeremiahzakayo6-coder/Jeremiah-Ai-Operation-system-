@@ -92,7 +92,26 @@ Small and medium-sized businesses spend a significant share of their time on rep
 
 ## Getting Started
 
-**Requirements:** Python 3.10 or newer. No external dependencies are needed yet.
+**Requirements:** Python 3.10 or newer. The `anthropic` package is optional and only needed for LLM mode.
+
+```bash
+# Clone the repository
+git clone https://github.com/jeremiahzakayo6-coder/Jeremiah-Ai-Operation-system-.git
+cd Jeremiah-Ai-Operation-system-
+
+# Run the demo in rule-based mode (no setup needed)
+python main.py
+```
+
+### LLM mode (optional)
+
+```bash
+pip install -r requirements.txt
+export ANTHROPIC_API_KEY="your-key-here"
+python main.py
+```
+
+Never commit your API key. If the key or package is missing, JAOS automatically falls back to rule-based mode. Finance totals are always computed in code, and customer replies always require human approval.
 
 ```bash
 # Clone the repository
