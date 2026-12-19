@@ -30,7 +30,7 @@
 
 **JAOS** is a multi-agent AI operating system built to streamline business operations. Rather than relying on a single general-purpose assistant, JAOS coordinates multiple specialised AI agents. Each agent owns a specific business domain, and a central orchestrator plans tasks and routes work between them.
 
-> **Project status:** JAOS is in early development. This document describes the vision and planned architecture.
+> **Project status:** JAOS is in early development. The orchestrator and the first two agents (Finance and Customer) work as a rule-based MVP; LLM integration is next.
 > ✅ = completed  |  🔲 = planned
 
 ## Problem Statement
