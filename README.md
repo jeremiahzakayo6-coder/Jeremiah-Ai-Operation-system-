@@ -108,10 +108,11 @@ The demo routes three sample requests through the orchestrator: an expense summa
 ## Roadmap
 
 - [x] Define project vision and scope
-- [ ] Set up project structure and configuration
-- [ ] Build the Orchestrator (task planning and delegation)
-- [ ] Implement Finance Agent (MVP)
-- [ ] Implement Customer Agent (MVP)
+- [x] Set up project structure and configuration
+- [x] Build the Orchestrator (keyword-based routing)
+- [x] Implement Finance Agent (MVP)
+- [x] Implement Customer Agent (MVP)
+- [ ] Connect agents to an LLM
 - [ ] Add workflow automation and scheduling
 - [ ] Add integrations (email, spreadsheets, messaging)
 - [ ] Write documentation and usage examples
