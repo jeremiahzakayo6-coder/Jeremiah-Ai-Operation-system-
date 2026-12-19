@@ -138,6 +138,5 @@ This project is intended to be released under the **MIT License**. Add a `LICENS
 
 ## Author
 
-**Jeremiah Zakayo**
-GitHub: [@jeremiahzakayo6gmail.com
-coder](https://github.com/jeremiahzakayo6-coder)
+**Jeremiah Zakayo**  
+GitHub: [@jeremiahzakayo6-coder](https://github.com/jeremiahzakayo6-coder)
