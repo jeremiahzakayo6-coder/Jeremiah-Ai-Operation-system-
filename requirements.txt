@@ -1,2 +1,3 @@
-# JAOS currently uses only the Python standard library (Python 3.10+).
-# Add third-party dependencies here as the project grows.
+# Optional: only needed for LLM mode. Without it JAOS runs in rule-based mode.
+# Python 3.10+ required.
+anthropic>=0.40.0
