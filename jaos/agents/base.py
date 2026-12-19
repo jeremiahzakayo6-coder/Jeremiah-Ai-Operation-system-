@@ -22,10 +22,18 @@ class Result:
 
 
 class BaseAgent(ABC):
-    """Every agent declares a name and keywords, and implements handle()."""
+    """Every agent declares a name, a description and keywords, and implements handle().
+
+    If an `llm` is supplied the agent can use it; without one it falls back to
+    simple rule-based behaviour.
+    """
 
     name: str = "base"
+    description: str = ""
     keywords: tuple = ()
+
+    def __init__(self, llm=None):
+        self.llm = llm
 
     def score(self, task: Task) -> int:
         """How well this agent fits the task (number of matching keywords)."""
