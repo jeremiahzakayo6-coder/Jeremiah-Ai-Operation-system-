@@ -30,7 +30,7 @@
 
 **JAOS** is a multi-agent AI operating system built to streamline business operations. Rather than relying on a single general-purpose assistant, JAOS coordinates multiple specialised AI agents. Each agent owns a specific business domain, and a central orchestrator plans tasks and routes work between them.
 
-> **Project status:** JAOS is in early development. The orchestrator and the first two agents (Finance and Customer) work as a rule-based MVP; LLM integration is next.
+> **Project status:** JAOS is in early development. The orchestrator, Finance Agent and Customer Agent work in two modes: rule-based (default) and LLM-powered when an Anthropic API key is configured.
 > ✅ = completed  |  🔲 = planned
 
 ## Problem Statement
@@ -103,6 +103,8 @@ cd Jeremiah-Ai-Operation-system-
 python main.py
 ```
 
+The demo routes three sample requests through the orchestrator: an expense summary (Finance Agent), a customer reply draft (Customer Agent), and an unsupported request that no agent can handle.
+
 ### LLM mode (optional)
 
 ```bash
@@ -111,18 +113,7 @@ export ANTHROPIC_API_KEY="your-key-here"
 python main.py
 ```
 
-Never commit your API key. If the key or package is missing, JAOS automatically falls back to rule-based mode. Finance totals are always computed in code, and customer replies always require human approval.
-
-```bash
-# Clone the repository
-git clone https://github.com/jeremiahzakayo6-coder/Jeremiah-Ai-Operation-system-.git
-cd Jeremiah-Ai-Operation-system-
-
-# Run the demo
-python main.py
-```
-
-The demo routes three sample requests through the orchestrator: an expense summary (Finance Agent), a customer reply draft (Customer Agent), and an unsupported request that no agent can handle.
+With a key configured, the orchestrator routes requests by meaning, the Finance Agent adds insights, and the Customer Agent drafts replies. If the key or package is missing, or an API call fails, JAOS automatically falls back to rule-based mode. Finance totals are always computed in code, and customer replies always require human approval.
 
 ## Roadmap
 
@@ -131,7 +122,7 @@ The demo routes three sample requests through the orchestrator: an expense summa
 - [x] Build the Orchestrator (keyword-based routing)
 - [x] Implement Finance Agent (MVP)
 - [x] Implement Customer Agent (MVP)
-- [ ] Connect agents to an LLM
+- [x] Connect agents to an LLM (Anthropic API, with rule-based fallback)
 - [ ] Add workflow automation and scheduling
 - [ ] Add integrations (email, spreadsheets, messaging)
 - [ ] Write documentation and usage examples
